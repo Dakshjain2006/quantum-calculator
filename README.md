@@ -1,6 +1,6 @@
 # 🔢 Quantum Calculator
 
-A visually stunning cyberpunk-aesthetic calculator with animated glow effects and full keyboard support.
+A calculator with a neon design, animated glow effects and full keyboard support.
 
 ## 🚀 Live Demo
 [Dakshjain2006.github.io/quantum-calculator](https://Dakshjain2006.github.io/quantum-calculator)
@@ -9,7 +9,7 @@ A visually stunning cyberpunk-aesthetic calculator with animated glow effects an
 - Full arithmetic: `+`, `−`, `×`, `÷`, `%`
 - Keyboard shortcut support
 - Cyberpunk neon glow design with CSS animations
-- Chained operations with expression display
+- Chained operations with the usual order (`×` and `÷` before `+` and `−`), worked out without `eval()`
 - Responsive layout
 
 ## 🛠 Tech Stack
